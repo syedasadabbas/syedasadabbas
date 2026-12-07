@@ -4,7 +4,7 @@
 
 ## Summary
 
-* **Total Commits:** 6597 commits across all time
+* **Total Commits:** 6588 commits across all time
 * **Total Repositories:** 37 repositories
 * **Active Accounts:** 3 GitHub accounts
 
@@ -14,7 +14,7 @@
 
 * **Account Created:** 2023-05-11
 * **Years Active:** 4
-* **Total Commits:** 4105 commits
+* **Total Commits:** 4096 commits
 * **Current Year:** 1153 commits
 * **Repositories:** 34
 * **Weeks of Data:** 188
