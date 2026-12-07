@@ -46,7 +46,7 @@
 <line x1="932.08" y1="500" x2="932.08" y2="505" class="grid-line"/>
 <text x="932.08" y="520" class="axis-label" text-anchor="middle">W35</text>
 <line x1="1146.04" y1="500" x2="1146.04" y2="505" class="grid-line"/>
-<path d="M100,500 L123.77,500 L147.55,500 L171.32,500 L195.09,500 L218.87,500 L242.64,500 L266.42,500 L290.19,500 L313.96,500 L337.74,500 L361.51,500 L385.28,500 L409.06,500 L432.83,500 L456.6,500 L480.38,500 L504.15,500 L527.92,500 L551.7,500 L575.47,500 L599.25,496.62 L623.02,491.54 L646.79,440.77 L670.57,373.08 L694.34,450.92 L718.11,388.31 L741.89,449.23 L765.66,432.31 L789.43,379.85 L813.21,384.92 L836.98,335.85 L860.75,366.31 L884.53,396.77 L908.3,252.92 L932.08,444.15 L955.85,481.38 L979.62,359.54 L1003.4,474.62 L1027.17,472.92 L1050.94,418.77 L1074.72,395.08 L1098.49,376.46 L1122.26,269.85 L1146.04,264.77 L1169.81,308.77 L1193.58,68.46 L1217.36,164.92 L1241.13,373.08 L1264.91,300.31 L1288.68,500 L1312.45,457.69 L1336.23,469.54" class="line"/>
+<path d="M100,500 L123.77,500 L147.55,500 L171.32,500 L195.09,500 L218.87,500 L242.64,500 L266.42,500 L290.19,500 L313.96,500 L337.74,500 L361.51,500 L385.28,500 L409.06,500 L432.83,500 L456.6,500 L480.38,500 L504.15,500 L527.92,500 L551.7,500 L575.47,496.62 L599.25,491.54 L623.02,440.77 L646.79,373.08 L670.57,450.92 L694.34,388.31 L718.11,449.23 L741.89,432.31 L765.66,379.85 L789.43,384.92 L813.21,335.85 L836.98,366.31 L860.75,396.77 L884.53,252.92 L908.3,444.15 L932.08,481.38 L955.85,359.54 L979.62,474.62 L1003.4,472.92 L1027.17,418.77 L1050.94,395.08 L1074.72,376.46 L1098.49,269.85 L1122.26,264.77 L1146.04,308.77 L1169.81,68.46 L1193.58,164.92 L1217.36,373.08 L1241.13,300.31 L1264.91,500 L1288.68,457.69 L1312.45,469.54 L1336.23,500" class="line"/>
 <circle cx="100" cy="500" r="4" class="point"/>
 <circle cx="123.77" cy="500" r="4" class="point"/>
 <circle cx="147.55" cy="500" r="4" class="point"/>
@@ -67,47 +67,47 @@
 <circle cx="504.15" cy="500" r="4" class="point"/>
 <circle cx="527.92" cy="500" r="4" class="point"/>
 <circle cx="551.7" cy="500" r="4" class="point"/>
-<circle cx="575.47" cy="500" r="4" class="point"/>
-<circle cx="599.25" cy="496.62" r="4" class="point"/>
-<circle cx="623.02" cy="491.54" r="4" class="point"/>
-<circle cx="646.79" cy="440.77" r="4" class="point"/>
-<circle cx="670.57" cy="373.08" r="4" class="point"/>
-<text x="670.57" y="361.08" class="point-label" text-anchor="middle">75</text>
-<circle cx="694.34" cy="450.92" r="4" class="point"/>
-<circle cx="718.11" cy="388.31" r="4" class="point"/>
-<circle cx="741.89" cy="449.23" r="4" class="point"/>
-<circle cx="765.66" cy="432.31" r="4" class="point"/>
-<circle cx="789.43" cy="379.85" r="4" class="point"/>
-<circle cx="813.21" cy="384.92" r="4" class="point"/>
-<text x="813.21" y="372.92" class="point-label" text-anchor="middle">68</text>
-<circle cx="836.98" cy="335.85" r="4" class="point"/>
-<circle cx="860.75" cy="366.31" r="4" class="point"/>
-<circle cx="884.53" cy="396.77" r="4" class="point"/>
-<circle cx="908.3" cy="252.92" r="4" class="point"/>
-<circle cx="932.08" cy="444.15" r="4" class="point"/>
-<circle cx="955.85" cy="481.38" r="4" class="point"/>
-<text x="955.85" y="469.38" class="point-label" text-anchor="middle">11</text>
-<circle cx="979.62" cy="359.54" r="4" class="point"/>
-<circle cx="1003.4" cy="474.62" r="4" class="point"/>
-<circle cx="1027.17" cy="472.92" r="4" class="point"/>
-<circle cx="1050.94" cy="418.77" r="4" class="point"/>
-<circle cx="1074.72" cy="395.08" r="4" class="point"/>
-<circle cx="1098.49" cy="376.46" r="4" class="point"/>
-<text x="1098.49" y="364.46" class="point-label" text-anchor="middle">73</text>
-<circle cx="1122.26" cy="269.85" r="4" class="point"/>
-<circle cx="1146.04" cy="264.77" r="4" class="point"/>
-<circle cx="1169.81" cy="308.77" r="4" class="point"/>
-<circle cx="1193.58" cy="68.46" r="4" class="point"/>
-<text x="1193.58" y="56.46" class="point-label" text-anchor="middle">255</text>
-<circle cx="1217.36" cy="164.92" r="4" class="point"/>
-<text x="1217.36" y="152.92" class="point-label" text-anchor="middle">198</text>
-<circle cx="1241.13" cy="373.08" r="4" class="point"/>
-<text x="1241.13" y="361.08" class="point-label" text-anchor="middle">75</text>
-<circle cx="1264.91" cy="300.31" r="4" class="point"/>
-<circle cx="1288.68" cy="500" r="4" class="point"/>
-<circle cx="1312.45" cy="457.69" r="4" class="point"/>
-<circle cx="1336.23" cy="469.54" r="4" class="point"/>
+<circle cx="575.47" cy="496.62" r="4" class="point"/>
+<circle cx="599.25" cy="491.54" r="4" class="point"/>
+<circle cx="623.02" cy="440.77" r="4" class="point"/>
+<circle cx="646.79" cy="373.08" r="4" class="point"/>
+<circle cx="670.57" cy="450.92" r="4" class="point"/>
+<text x="670.57" y="438.92" class="point-label" text-anchor="middle">29</text>
+<circle cx="694.34" cy="388.31" r="4" class="point"/>
+<circle cx="718.11" cy="449.23" r="4" class="point"/>
+<circle cx="741.89" cy="432.31" r="4" class="point"/>
+<circle cx="765.66" cy="379.85" r="4" class="point"/>
+<circle cx="789.43" cy="384.92" r="4" class="point"/>
+<circle cx="813.21" cy="335.85" r="4" class="point"/>
+<text x="813.21" y="323.85" class="point-label" text-anchor="middle">97</text>
+<circle cx="836.98" cy="366.31" r="4" class="point"/>
+<circle cx="860.75" cy="396.77" r="4" class="point"/>
+<circle cx="884.53" cy="252.92" r="4" class="point"/>
+<circle cx="908.3" cy="444.15" r="4" class="point"/>
+<circle cx="932.08" cy="481.38" r="4" class="point"/>
+<circle cx="955.85" cy="359.54" r="4" class="point"/>
+<text x="955.85" y="347.54" class="point-label" text-anchor="middle">83</text>
+<circle cx="979.62" cy="474.62" r="4" class="point"/>
+<circle cx="1003.4" cy="472.92" r="4" class="point"/>
+<circle cx="1027.17" cy="418.77" r="4" class="point"/>
+<circle cx="1050.94" cy="395.08" r="4" class="point"/>
+<circle cx="1074.72" cy="376.46" r="4" class="point"/>
+<circle cx="1098.49" cy="269.85" r="4" class="point"/>
+<text x="1098.49" y="257.85" class="point-label" text-anchor="middle">136</text>
+<circle cx="1122.26" cy="264.77" r="4" class="point"/>
+<circle cx="1146.04" cy="308.77" r="4" class="point"/>
+<circle cx="1169.81" cy="68.46" r="4" class="point"/>
+<text x="1169.81" y="56.46" class="point-label" text-anchor="middle">255</text>
+<circle cx="1193.58" cy="164.92" r="4" class="point"/>
+<text x="1193.58" y="152.92" class="point-label" text-anchor="middle">198</text>
+<circle cx="1217.36" cy="373.08" r="4" class="point"/>
+<circle cx="1241.13" cy="300.31" r="4" class="point"/>
+<text x="1241.13" y="288.31" class="point-label" text-anchor="middle">118</text>
+<circle cx="1264.91" cy="500" r="4" class="point"/>
+<circle cx="1288.68" cy="457.69" r="4" class="point"/>
+<circle cx="1312.45" cy="469.54" r="4" class="point"/>
+<circle cx="1336.23" cy="500" r="4" class="point"/>
 <line x1="100" y1="60" x2="100" y2="500" class="axis-line"/>
 <line x1="100" y1="500" x2="1360" y2="500" class="axis-line"/>
-<text x="1390" y="590" class="axis-label" text-anchor="end" font-size="11">Generated: 2026-12-06</text>
+<text x="1390" y="590" class="axis-label" text-anchor="end" font-size="11">Generated: 2026-12-07</text>
 </svg>
