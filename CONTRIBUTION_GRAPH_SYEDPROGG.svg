@@ -14,7 +14,7 @@
 <rect width="1400" height="600" class="bg"/>
 
 <text x="700" y="35" class="title" text-anchor="middle">📊 Learning Projects (@syedprogg)</text>
-<text x="700" y="55" class="subtitle" text-anchor="middle">All-Time: 2226 commits (53 weeks) | Current Year: 2226 | 1y since 2026-04-27</text>
+<text x="700" y="55" class="subtitle" text-anchor="middle">All-Time: 2273 commits (53 weeks) | Current Year: 2273 | 1y since 2026-04-27</text>
 <line x1="100" y1="500" x2="1360" y2="500" class="grid-line" stroke-dasharray="2,2"/>
 <text x="90" y="504" class="axis-label" text-anchor="end">0</text>
 <line x1="100" y1="456" x2="1360" y2="456" class="grid-line" stroke-dasharray="2,2"/>
@@ -46,7 +46,7 @@
 <line x1="932.08" y1="500" x2="932.08" y2="505" class="grid-line"/>
 <text x="932.08" y="520" class="axis-label" text-anchor="middle">W35</text>
 <line x1="1146.04" y1="500" x2="1146.04" y2="505" class="grid-line"/>
-<path d="M100,500 L123.77,500 L147.55,500 L171.32,500 L195.09,500 L218.87,500 L242.64,500 L266.42,500 L290.19,500 L313.96,500 L337.74,500 L361.51,500 L385.28,500 L409.06,500 L432.83,500 L456.6,500 L480.38,500 L504.15,500 L527.92,500 L551.7,500 L575.47,496.62 L599.25,491.54 L623.02,440.77 L646.79,373.08 L670.57,450.92 L694.34,388.31 L718.11,449.23 L741.89,432.31 L765.66,379.85 L789.43,384.92 L813.21,335.85 L836.98,366.31 L860.75,396.77 L884.53,252.92 L908.3,444.15 L932.08,481.38 L955.85,359.54 L979.62,474.62 L1003.4,472.92 L1027.17,418.77 L1050.94,395.08 L1074.72,376.46 L1098.49,269.85 L1122.26,264.77 L1146.04,308.77 L1169.81,68.46 L1193.58,164.92 L1217.36,373.08 L1241.13,300.31 L1264.91,500 L1288.68,457.69 L1312.45,469.54 L1336.23,493.23" class="line"/>
+<path d="M100,500 L123.77,500 L147.55,500 L171.32,500 L195.09,500 L218.87,500 L242.64,500 L266.42,500 L290.19,500 L313.96,500 L337.74,500 L361.51,500 L385.28,500 L409.06,500 L432.83,500 L456.6,500 L480.38,500 L504.15,500 L527.92,500 L551.7,500 L575.47,496.62 L599.25,491.54 L623.02,440.77 L646.79,373.08 L670.57,450.92 L694.34,388.31 L718.11,449.23 L741.89,432.31 L765.66,379.85 L789.43,384.92 L813.21,335.85 L836.98,366.31 L860.75,396.77 L884.53,252.92 L908.3,444.15 L932.08,481.38 L955.85,359.54 L979.62,474.62 L1003.4,472.92 L1027.17,418.77 L1050.94,395.08 L1074.72,376.46 L1098.49,269.85 L1122.26,264.77 L1146.04,308.77 L1169.81,68.46 L1193.58,164.92 L1217.36,373.08 L1241.13,300.31 L1264.91,500 L1288.68,457.69 L1312.45,393.38 L1336.23,489.85" class="line"/>
 <circle cx="100" cy="500" r="4" class="point"/>
 <circle cx="123.77" cy="500" r="4" class="point"/>
 <circle cx="147.55" cy="500" r="4" class="point"/>
@@ -105,9 +105,9 @@
 <text x="1241.13" y="288.31" class="point-label" text-anchor="middle">118</text>
 <circle cx="1264.91" cy="500" r="4" class="point"/>
 <circle cx="1288.68" cy="457.69" r="4" class="point"/>
-<circle cx="1312.45" cy="469.54" r="4" class="point"/>
-<circle cx="1336.23" cy="493.23" r="4" class="point"/>
+<circle cx="1312.45" cy="393.38" r="4" class="point"/>
+<circle cx="1336.23" cy="489.85" r="4" class="point"/>
 <line x1="100" y1="60" x2="100" y2="500" class="axis-line"/>
 <line x1="100" y1="500" x2="1360" y2="500" class="axis-line"/>
-<text x="1390" y="590" class="axis-label" text-anchor="end" font-size="11">Generated: 2026-12-10</text>
+<text x="1390" y="590" class="axis-label" text-anchor="end" font-size="11">Generated: 2026-12-11</text>
 </svg>
